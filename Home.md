@@ -23,6 +23,8 @@ tags: [Azure, webdevelopment]
 ```
 {% include embed/{Platform}.html id='{ID}' %}
 
+{% include embed/youtube.html id='l9AzO1FMgM8' %}
+
 ```
 
 ## Reference 
