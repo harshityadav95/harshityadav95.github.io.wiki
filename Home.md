@@ -5,7 +5,7 @@ Welcome to the harshityadav95.github.io wiki!
 
 ## New Article Header
 
-Page name : 20xx-01-01-new-article.md
+Page name : 20xx-MM-DD-new-article.md
 
 ```
 ---
